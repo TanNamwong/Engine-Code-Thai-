@@ -1,0 +1,388 @@
+{
+ "market": "Thailand",
+ "updated": "2026-12-08",
+ "brand_count": 64,
+ "brands": [
+  {
+   "name": "Audi",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "BAW",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Bentley",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "BMW",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "BYD",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Changan",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Chery",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Chevrolet",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "DFSK",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Deepal",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Denza",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Ferrari",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Firefly",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Ford",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Foton",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "GAC",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Geely",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "GWM",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Hino",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Honda",
+   "models": [],
+   "oem": {
+    "label": "Honda Thailand – เว็บไซต์ทางการ",
+    "url": "https://www.honda.co.th/",
+    "scope": "ช่องทางผู้ผลิตไทย; ในชุดข้อมูลนี้ยังไม่มีลิงก์ Repair Manual/DTC OEM สาธารณะที่ยืนยันได้"
+   }
+  },
+  {
+   "name": "Hongqi",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Hyundai",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "iCAUR",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Isuzu",
+   "models": [],
+   "oem": {
+    "label": "Isuzu Thailand – คู่มือการใช้รถ",
+    "url": "https://www.isuzu-tis.com/service/owners-manual",
+    "scope": "คู่มือผู้ใช้รถ D-MAX และ MU-X ตามปี/รุ่น; ไม่ใช่ Repair Manual ฉบับช่าง"
+   }
+  },
+  {
+   "name": "Jaguar",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Jaecoo",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Jeep",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Kia",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "King Long",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Leapmotor",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Lexus",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Lotus",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Lynk & Co",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Maserati",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Maxus",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Mazda",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Mercedes-Benz",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "MG",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "MINI",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Mitsubishi",
+   "models": [],
+   "oem": {
+    "label": "Mitsubishi Thailand – คู่มือการใช้รถ",
+    "url": "https://www.mitsubishi-motors.co.th/th/after-sales/promotion-and-other-services/owner-manual",
+    "scope": "คู่มือผู้ใช้รถหลายรุ่นและปี; ไม่ใช่ Repair Manual ฉบับช่าง"
+   }
+  },
+  {
+   "name": "Neta",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Nex",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Nissan",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Omoda",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Peugeot",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Porsche",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Riddara",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Subaru",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Suzuki",
+   "models": [
+    "ALL NEW SUZUKI FRONX",
+    "SWIFT",
+    "e VITARA",
+    "JIMNY",
+    "CARRY",
+    "CIAZ",
+    "CELERIO",
+    "Ertiga",
+    "SX4",
+    "APV",
+    "Grand Vitara",
+    "XL7 (ไม่ Hybrid)",
+    "XL7 Hybrid"
+   ],
+   "oem": {
+    "label": "Suzuki Thailand – คู่มือการใช้รถ",
+    "url": "https://www.suzuki.co.th/services/usermanual",
+    "scope": "คู่มือผู้ใช้รถที่ Suzuki Thailand เผยแพร่; ตารางเช็กระยะและบริการหลังการขาย; ไม่ใช่ Repair Manual ฉบับช่าง",
+    "manual": "https://www.suzuki.co.th/services/periodical",
+    "service": "https://www.suzukiservice.info/",
+    "models": [
+     "ALL NEW SUZUKI FRONX",
+     "SWIFT",
+     "XL7 HYBRID",
+     "e VITARA",
+     "JIMNY",
+     "CARRY",
+     "CIAZ",
+     "CELERIO",
+     "Ertiga",
+     "SX4",
+     "APV",
+     "Grand Vitara"
+    ]
+   },
+   "model_notes": {
+    "XL7 (ไม่ Hybrid)": "รุ่น XL7 เครื่องยนต์เบนซิน ไม่ใช่ XL7 Hybrid; โปรดระบุปีและรหัสเครื่องยนต์จากรถจริงก่อนเลือกข้อมูลซ่อม",
+    "XL7 Hybrid": "แยกจาก XL7 รุ่นไม่ Hybrid; ตรวจสอบปีรถและระบบขับเคลื่อนจากรถจริง"
+   }
+  },
+  {
+   "name": "Tata",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Tesla",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Toyota",
+   "models": [],
+   "oem": {
+    "label": "Toyota Thailand – บริการหลังการขาย",
+    "url": "https://aftersales.toyota.co.th/",
+    "scope": "บริการหลังการขายและข้อมูลเช็กระยะ; คู่มือรถบางรุ่นผ่าน T-Connect; ไม่ใช่คลัง Repair Manual สาธารณะ",
+    "manual": "https://www.toyota.co.th/t-connect"
+   }
+  },
+  {
+   "name": "Volkswagen",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Volvo",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Voyah",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Wuling",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "XPENG",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Zeekr",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Avatr",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Forthing",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Haval",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "ORA",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Tank",
+   "models": [],
+   "oem": {}
+  },
+  {
+   "name": "Smart",
+   "models": [],
+   "oem": {}
+  }
+ ],
+ "notes": [
+  "รายชื่อยี่ห้อเป็นดัชนีตั้งต้นของแบรนด์ที่พบในตลาด/งานแสดงรถไทย ไม่ใช่ทะเบียนผู้ผลิตหรือรายการรุ่นที่จำหน่ายอยู่ในปัจจุบันทั้งหมด",
+  "หากไม่มีรุ่นในรายการ ให้กรอกชื่อรุ่นและปีเองได้",
+  "คู่มือ Owner Manual ไม่ใช่ Repair Manual และไม่ควรใช้แทนขั้นตอนซ่อมของช่าง",
+  "ยังไม่มีข้อมูล DTC/ขั้นตอนซ่อม OEM ที่ตรวจสอบได้สำหรับทุกยี่ห้อและทุกรุ่น"
+ ]
+}
