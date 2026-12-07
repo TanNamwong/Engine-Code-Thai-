@@ -3,8 +3,8 @@
   "short_name": "Engine Thai",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#071928",
-  "theme_color": "#0b2336",
+  "background_color": "#fffdf8",
+  "theme_color": "#14513a",
   "lang": "th",
   "description": "คลังแปลรหัส OBD-II ภาษาไทย",
   "icons": [

@@ -77,3 +77,4 @@ main{max-width:900px;margin:auto;padding:20px 17px 26px}.page{display:none;anima
 .oem-details{margin:12px 0}
 .oem-details>summary{cursor:pointer;padding:14px;border:1px solid currentColor;border-radius:14px;font-weight:700}
 #searchInput::-webkit-search-cancel-button{display:none}
+.dtc-sec{border-top:1px solid #8884;padding:8px 0;overflow-wrap:anywhere}.dtc-sec h3{margin:0 0 4px;font-size:1rem}

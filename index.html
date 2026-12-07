@@ -2,27 +2,27 @@
 <html lang="th">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0b2336"><meta name="description" content="Engine Code Thai — ค้นหารหัส OBD-II พร้อมคำแปลภาษาไทย">
+<meta name="theme-color" content="#14513a"><meta name="description" content="Engine Code Thai — ค้นหารหัส OBD-II พร้อมคำแปลภาษาไทย">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png">
-<title>Engine Code Thai</title><link rel="stylesheet" href="styles.css">
+<title>Engine Code Thai</title><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="theme.css">
 </head>
 <body>
 <header class="topbar">
   <div class="brand"><div class="brand-icon" aria-hidden="true">🛠️</div><div><div class="brand-name">Engine Code <span>Thai</span></div><div class="brand-sub">OBD-II DIAGNOSTIC GUIDE</div></div></div>
-  <button class="icon-btn" id="installBtn" aria-label="ติดตั้งแอป" title="ติดตั้งแอป">⬇️</button>
+  <button class="icon-btn" id="installBtn" hidden aria-label="ติดตั้งแอป" title="ติดตั้งแอป">⬇️</button>
 </header>
 <main id="app">
   <section class="page active" id="homePage">
     <div class="hero">
-      <div class="hero-copy"><div class="eyebrow">SMART OBD-II LIBRARY</div><h1>เข้าใจรหัสรถ<br><span>ง่ายในไม่กี่วินาที</span></h1><p>ค้นหาและแปลความหมายรหัสแจ้งเตือนรถยนต์เป็นภาษาไทย</p><button class="primary-btn" data-go="codes">🔎 ค้นหารหัสเลย</button></div>
+      <div class="hero-copy"><div class="eyebrow">SMART OBD-II LIBRARY</div><h1>เข้าใจรหัสรถ<br><span>ง่ายในไม่กี่วินาที</span></h1><p>ค้นหาและแปลความหมายรหัสแจ้งเตือนรถยนต์เป็นภาษาไทย</p></div>
       <div class="hero-art"><span class="hero-car">🚗</span><div class="scan-ring">OBD<br>II</div></div>
     </div>
-    <div class="section-heading"><div><h2>หมวดรหัส</h2><p>เลือกกลุ่มรหัสเพื่อเริ่มค้นหา</p></div><span class="pill">2 หมวดหลัก</span></div>
+    <div class="section-heading"><div><h2>🗂️ หมวดรหัส</h2><p>เลือกกลุ่มรหัสเพื่อเริ่มค้นหา</p></div><span class="pill">2 หมวดหลัก</span></div>
     <div class="category-grid">
       <button class="category-card p-card" data-group="P"><span class="cat-emoji">🛠️</span><span class="cat-code">P-CODE</span><strong>เครื่องยนต์ & ระบบส่งกำลัง</strong><small>Powertrain</small><b id="pCount">— รหัส</b></button>
       <button class="category-card u-card" data-group="U"><span class="cat-emoji">🔗</span><span class="cat-code">U-CODE</span><strong>ระบบสื่อสาร & เครือข่าย</strong><small>Network / Communication</small><b id="uCount">— รหัส</b></button>
     </div>
-    <div class="section-heading"><div><h2>ภาพรวม OBD-II</h2><p>ข้อมูลหลักจากคู่มือที่แนบมา</p></div></div>
+    <div class="section-heading"><div><h2>📊 ภาพรวม OBD-II</h2><p>ข้อมูลหลักจากคู่มือที่แนบมา</p></div></div>
     <div id="overviewCards" class="overview-list"></div>
     <div class="notice">💡 <b>ควรทราบ:</b> รหัส DTC เป็นแนวทางช่วยวิเคราะห์ ไม่ได้ยืนยันว่าอุปกรณ์ชิ้นนั้นเสียโดยตรง ควรตรวจสอบข้อมูลรถและวิเคราะห์ร่วมกับอาการจริง</div>
   </section>
@@ -35,9 +35,9 @@
 
     <div class="toolbar search-result-heading" id="searchCountRow" hidden><span id="searchCount"></span></div>
     <div id="searchResults" class="code-list"></div>
-    <details class="oem-details"><summary>🚘 ตรวจรหัสตามยี่ห้อ / รุ่นรถ (แตะเพื่อเปิด)</summary>
+    <details class="oem-details"><summary>🔍 วิเคราะห์รหัส DTC (แตะเพื่อเปิด)</summary>
     <section class="oem-panel" aria-labelledby="oemHeading">
-      <div class="oem-title"><span>🚘</span><div><h2 id="oemHeading">ข้อมูลตามยี่ห้อและรุ่นรถ</h2><p>เลือกข้อมูลรถเพื่อดูแหล่งอ้างอิงจากผู้ผลิต</p></div></div>
+      <div class="oem-title"><span>🚘</span><div><h2 id="oemHeading">วิเคราะห์รหัสตามรถ</h2><p>กรอกรหัส DTC ส่วนข้อมูลรถใส่หรือไม่ก็ได้</p></div></div>
       <div class="oem-form">
         <label>ยี่ห้อ<select id="oemMake"><option value="">กำลังโหลดรายชื่อ...</option></select></label>
         <label>รุ่นรถ<input id="oemModel" list="oemModelOptions" placeholder="เลือกรุ่นหรือพิมพ์ชื่อรุ่น"><datalist id="oemModelOptions"></datalist></label>
@@ -45,7 +45,7 @@
         <label>เครื่องยนต์ / รหัสเครื่อง<input id="oemEngine" placeholder="ถ้าทราบ"></label>
         <label class="full">รหัส DTC<input id="oemDtc" maxlength="5" autocapitalize="characters" placeholder="เช่น P0014"></label>
       </div>
-      <button id="oemAnalyze" class="oem-action" type="button">ตรวจสอบแหล่งข้อมูลและประเภทของรหัส</button>
+      <button id="oemAnalyze" class="oem-action" type="button">🔍 วิเคราะห์รหัส</button>
       <div id="oemResult" class="oem-result" aria-live="polite"><div class="empty">กรอกยี่ห้อ รุ่น ปี และรหัส DTC เพื่อดูข้อมูลที่ตรวจสอบได้</div></div>
       <div class="oem-separation"><b>📘 แหล่งข้อมูลผู้ผลิต</b><div id="oemLinks" class="oem-links"><span>เลือกยี่ห้อเพื่อแสดงช่องทางทางการ</span></div></div>
       <p class="oem-warning">ข้อควรระวัง: คู่มือผู้ใช้รถ (Owner Manual) ให้ข้อมูลการใช้งาน/บำรุงรักษา ไม่ใช่คู่มือซ่อมฉบับช่าง (Repair Manual) ระบบจะไม่สร้างขั้นตอนซ่อมหรือคำแปล OEM เอง หากไม่มีเอกสารเฉพาะรุ่นและปีที่ยืนยันได้</p>
@@ -65,14 +65,15 @@
   <section class="page" id="garagePage">
     <div class="page-title"><span class="title-icon">🚙</span><div><h1>โรงรถและประวัติ</h1><p>จัดเก็บข้อมูลรถและประวัติการตรวจสอบในเครื่องนี้</p></div></div>
     <div class="info-card"><h3>➕ เพิ่มรถของฉัน</h3><form id="vehicleForm" class="record-form">
-      <div class="form-grid"><label>ยี่ห้อรถ<input id="vehicleMake" required maxlength="40" placeholder="กรอกข้อมูล"></label><label>รุ่นรถ<input id="vehicleModel" required maxlength="50" placeholder="กรอกข้อมูล"></label><label>ปีรถ<input id="vehicleYear" inputmode="numeric" maxlength="4" placeholder="กรอกข้อมูล"></label><label>เครื่องยนต์<input id="vehicleEngine" maxlength="50" placeholder="กรอกข้อมูล"></label><label class="full-field">ทะเบียนรถ (ไม่บังคับ)<input id="vehiclePlate" maxlength="20" placeholder="กรอกทะเบียนรถ"></label></div>
-      <button class="form-submit" type="submit">บันทึกข้อมูลรถ</button>
+      <div class="form-grid"><label class="full-field">แม่แบบรถ<select id="vehiclePreset"><option value="">กรอกเอง (รถรุ่นอื่น)</option><option value="xl7">Suzuki XL7 (ไม่ Hybrid)</option><option value="xl7h">Suzuki XL7 Hybrid</option></select></label><p class="full-field muted" id="presetNote"></p><label>ยี่ห้อรถ<input id="vehicleMake" required maxlength="40" placeholder="กรอกข้อมูล"></label><label>รุ่นรถ<input id="vehicleModel" required maxlength="50" placeholder="กรอกข้อมูล"></label><label>ปีรถ<input id="vehicleYear" inputmode="numeric" maxlength="4" placeholder="กรอกข้อมูล"></label><label>เครื่องยนต์<input id="vehicleEngine" maxlength="50" placeholder="กรอกข้อมูล"></label><label>รุ่นย่อย<input id="vehicleTrim" maxlength="40" placeholder="เช่น GLX"></label><label>รหัสเครื่องยนต์<input id="vehicleEngineCode" maxlength="20"></label><label>ระบบเกียร์<select id="vehicleGear"><option value="">ไม่ระบุ</option><option value="อัตโนมัติ 4 สปีด">อัตโนมัติ 4 สปีด</option><option value="อัตโนมัติ (อื่น)">อัตโนมัติ (อื่น)</option><option value="CVT">CVT</option><option value="ธรรมดา">ธรรมดา</option></select></label><label>เชื้อเพลิง<select id="vehicleFuel"><option value="">ไม่ระบุ</option><option value="เบนซิน/แก๊สโซฮอล์">เบนซิน/แก๊สโซฮอล์</option><option value="เบนซิน Mild Hybrid">เบนซิน Mild Hybrid</option><option value="ดีเซล">ดีเซล</option><option value="Hybrid">Hybrid</option><option value="ไฟฟ้า">ไฟฟ้า</option><option value="LPG/CNG">LPG/CNG</option></select></label><label>เลขไมล์ปัจจุบัน (กม.)<input id="vehicleMileage" type="number" min="0"></label><label class="full-field">ทะเบียนรถ (ไม่บังคับ)<input id="vehiclePlate" maxlength="20" placeholder="กรอกทะเบียนรถ"></label></div>
+      <button class="form-submit" type="submit">💾 บันทึกข้อมูลรถ</button><button class="export-btn" type="reset">ล้างฟอร์ม / ยกเลิกแก้ไข</button>
     </form></div>
     <div class="info-card"><div class="garage-heading"><h3>🚘 รถของฉัน</h3><span id="vehicleCount" class="pill">0 คัน</span></div><div id="vehicleList" class="vehicle-list"></div></div>
+    <div class="info-card"><h3>🔧 ประวัติการบำรุงรักษา</h3><form id="maintForm" class="record-form"><label>เลือกรถ<select id="maintVehicle" required></select></label><div class="form-grid"><label>วันที่<input id="maintDate" type="date" required></label><label>เลขไมล์ (กม.)<input id="maintMileage" type="number" min="0"></label><label>รายการ<input id="maintType" required maxlength="80" placeholder="เช่น เปลี่ยนน้ำมันเครื่อง"></label><label>ค่าใช้จ่าย (บาท)<input id="maintCost" type="number" min="0"></label><label class="full-field">รายละเอียด<textarea id="maintDetail" rows="2" maxlength="500"></textarea></label></div><button class="form-submit" type="submit">🔧 บันทึกการบำรุงรักษา</button></form><p class="muted">แสดงเฉพาะประวัติของรถคันที่เลือก ไม่นำข้อมูลจากคันหรือรุ่นอื่นมาใช้</p><button type="button" id="exportMaint" class="export-btn">⬇️ ส่งออกประวัติบำรุงรักษา (CSV)</button><div id="maintList" class="inspection-list"></div></div>
     <div class="info-card"><h3>📝 บันทึกผลตรวจสอบ</h3><form id="inspectionForm" class="record-form">
       <label>เลือกรถ<select id="inspectionVehicle" required><option value="">— เพิ่มรถก่อน —</option></select></label>
       <div class="form-grid"><label>วันที่ตรวจ<input id="inspectionDate" type="date" required></label><label>เลขไมล์ (กม.)<input id="inspectionMileage" inputmode="numeric" placeholder="กรอกข้อมูล"></label><label>รหัส OBD-II (ไม่บังคับ)<input id="inspectionCode" maxlength="5" placeholder="กรอกข้อมูล"></label><label>ระดับที่ผู้ตรวจประเมิน<select id="inspectionLevel"><option value="เฝ้าสังเกต">เฝ้าสังเกต</option><option value="ควรตรวจสอบเร็ว ๆ นี้">ควรตรวจสอบเร็ว ๆ นี้</option><option value="ควรหยุดใช้และขอความช่วยเหลือ">ควรหยุดใช้และขอความช่วยเหลือ</option></select></label><label class="full-field">อาการ / สิ่งที่พบ<textarea id="inspectionSymptom" rows="3" maxlength="500" placeholder="ระบุอาการหรือสิ่งที่ตรวจพบ"></textarea></label><label class="full-field">การตรวจสอบหรือการดำเนินการ<textarea id="inspectionAction" rows="3" maxlength="500" placeholder="ระบุสิ่งที่ตรวจสอบหรือดำเนินการแล้ว"></textarea></label></div>
-      <button class="form-submit" type="submit">บันทึกผลตรวจสอบ</button>
+      <button class="form-submit" type="submit">📝 บันทึกผลตรวจสอบ</button>
     </form></div>
     <div class="info-card"><div class="garage-heading"><h3>📋 ประวัติการตรวจรถ</h3><button id="exportInspections" class="export-btn">⬇️ ส่งออกรายงาน CSV</button></div><div id="inspectionList" class="inspection-list"></div></div>
     <div class="info-card"><h3>💾 สำรองข้อมูล</h3><p>สำรองข้อมูลรถ ประวัติการตรวจ รายการโปรด และประวัติการเปิดรหัส เป็นไฟล์ JSON เพื่อย้ายไปยังอุปกรณ์อื่นหรือกู้คืนภายหลัง</p><div class="backup-actions"><button id="exportBackup" class="export-btn">⬇️ สำรองข้อมูลทั้งหมด</button><button id="importBackupBtn" class="export-btn">⬆️ นำเข้าไฟล์สำรอง</button><input id="importBackupFile" type="file" accept="application/json,.json" hidden></div><p class="muted">การนำเข้าจะแทนที่ข้อมูลที่บันทึกไว้ในอุปกรณ์นี้ กรุณาสำรองข้อมูลปัจจุบันก่อน</p></div>
@@ -82,8 +83,8 @@
   <section class="page" id="infoPage">
     <div class="page-title"><span class="title-icon">ℹ️</span><div><h1>เกี่ยวกับแอป</h1><p>คู่มือรหัสวิเคราะห์รถยนต์</p></div></div>
     <div class="info-card"><div class="info-symbol">🚗</div><h2>Engine Code Thai</h2><p>คลังแปลรหัส OBD-II ภาษาไทย สำหรับค้นหาและทำความเข้าใจรหัสวิเคราะห์ปัญหารถยนต์</p><div class="info-stats"><div><b id="totalCount">—</b><small>รหัสในฐานข้อมูล</small></div><div><b>Offline</b><small>ใช้งานออฟไลน์ได้</small></div></div></div>
-    <div class="info-card"><h3>🧭 วิธีใช้คลังรหัส</h3><p>เลือกหมวด P-Code หรือ U-Code จากนั้นเลือกกลุ่มย่อย หรือใช้ช่องค้นหาเพื่อค้นหาด้วยรหัสและคำอธิบาย แตะรายการเพื่อดูรายละเอียด กดดาวเพื่อเก็บรหัสไว้ในรายการโปรด</p><h3>📖 OBD-II คืออะไร?</h3><p>ระบบวินิจฉัยรถยนต์ที่ช่วยอ่านรหัสปัญหาและข้อมูลการทำงานจากกล่องควบคุมรถยนต์</p><h3>📡 โปรโตคอล OBD-II</h3><p id="protocolText"></p></div>
-    <div class="info-card update-card"><h3>🔄 อัปเดตแอป</h3><p>ตรวจสอบเวอร์ชันใหม่จากผู้พัฒนาได้ที่นี่ เมื่อมีเวอร์ชันใหม่จะแจ้งเตือนและสามารถกดอัปเดตได้ทันที</p><div class="update-row"><span id="appVersion">เวอร์ชัน 2.1.0</span><button id="checkUpdateBtn" class="update-check">ตรวจสอบอัปเดต</button></div><p id="updateStatus" class="update-status" aria-live="polite">ระบบพร้อมตรวจสอบอัปเดต</p></div>
+    <div class="info-card"><h3>📲 ติดตั้งแอป</h3><p>ใช้เมนูของเบราว์เซอร์ (บน iPhone กดปุ่มแชร์) แล้วเลือก “เพิ่มลงในหน้าจอหลัก”</p><h3>🧭 วิธีใช้คลังรหัส</h3><p>เลือกหมวด P-Code หรือ U-Code จากนั้นเลือกกลุ่มย่อย หรือใช้ช่องค้นหาเพื่อค้นหาด้วยรหัสและคำอธิบาย แตะรายการเพื่อดูรายละเอียด กดดาวเพื่อเก็บรหัสไว้ในรายการโปรด</p><h3>📖 OBD-II คืออะไร?</h3><p>ระบบวินิจฉัยรถยนต์ที่ช่วยอ่านรหัสปัญหาและข้อมูลการทำงานจากกล่องควบคุมรถยนต์</p><h3>📡 โปรโตคอล OBD-II</h3><p id="protocolText"></p></div>
+    <div class="info-card update-card"><h3>🔄 อัปเดตแอป</h3><p>ตรวจสอบเวอร์ชันใหม่จากผู้พัฒนาได้ที่นี่ เมื่อมีเวอร์ชันใหม่จะแจ้งเตือนและสามารถกดอัปเดตได้ทันที</p><div class="update-row"><span id="appVersion">เวอร์ชัน 2.6.0</span><button id="checkUpdateBtn" class="update-check">🔄 ตรวจสอบอัปเดต</button></div><p id="updateStatus" class="update-status" aria-live="polite">ระบบพร้อมตรวจสอบอัปเดต</p></div>
     <div class="info-card"><h3>📄 แหล่งข้อมูล</h3><p>จัดเรียงและถอดรายการจากไฟล์ “แปลโค้ด OBD2 ภาษาไทย” ที่ผู้ใช้แนบมา (59 หน้า) ข้อความบางรายการอาจมีรูปแบบการเว้นวรรคตามต้นฉบับ PDF</p><p class="muted">ข้อมูลรหัสและคำแปลอาจแตกต่างกันตามผู้ผลิตรถยนต์ รุ่นรถ และปีที่ผลิต โปรดตรวจสอบคู่มือซ่อมของรถคันนั้นประกอบ</p></div>
   </section>
 </main>
@@ -97,5 +98,5 @@
 <div class="modal-backdrop" id="modalBackdrop"><article class="detail-modal"><button class="modal-close" id="modalClose">✕</button><div id="modalContent"></div></article></div>
 <div class="update-banner" id="updateBanner" role="status" aria-live="polite"><div><b>✨ มีเวอร์ชันใหม่พร้อมใช้งาน</b><small>อัปเดตเพื่อรับฟีเจอร์และการปรับปรุงล่าสุด</small></div><button id="applyUpdateBtn">อัปเดต</button><button id="dismissUpdateBtn" aria-label="ปิด">✕</button></div>
 <div class="toast" id="toast"></div>
-<script src="app.js"></script>
+<script src="app.js"></script><script src="dtc.js"></script>
 </body></html>
